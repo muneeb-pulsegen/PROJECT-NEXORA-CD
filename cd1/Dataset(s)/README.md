@@ -1,5 +1,5 @@
 # Dataset(s)
 
-No dataset files were provided with the available submission files.
+No dataset is included with this submission because Nexora is an agentic AI project and does not depend on a fixed dataset for its core functionality.
 
-Add any project dataset files in this folder before writing CD No. 1, if datasets are required for evaluation or reproduction.
+The project is evaluated by installing and running the packaged application rather than by loading a separate dataset.
