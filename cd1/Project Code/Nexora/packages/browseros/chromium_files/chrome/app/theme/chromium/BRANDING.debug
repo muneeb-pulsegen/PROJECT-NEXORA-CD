@@ -1,0 +1,10 @@
+COMPANY_FULLNAME=Nexora Development
+COMPANY_SHORTNAME=Nexora Dev
+PRODUCT_FULLNAME=Nexora Dev
+PRODUCT_SHORTNAME=Nexora Dev
+PRODUCT_INSTALLER_FULLNAME=Nexora Dev Installer
+PRODUCT_INSTALLER_SHORTNAME=Nexora Dev Installer
+COPYRIGHT=Copyright @2025@ Nexora Development. All rights reserved.
+MAC_BUNDLE_ID=com.browseros.dev.Nexora
+MAC_CREATOR_CODE=Cr24
+MAC_TEAM_ID=
